@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KAY DEK NA AAYA HAI</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f172a, #0f3b63);
+      font-family: "Poppins", sans-serif;
+      color: #fff;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 7vw, 5rem);
+      text-transform: uppercase;
+      color: transparent;
+      background: linear-gradient(90deg, #ffdd57, #ffd6a5, #ffffff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      animation: glow 2s ease-in-out infinite;
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: rgba(255, 255, 255, 0.9);
+      letter-spacing: 1px;
+    }
+
+    .signature {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2rem;
+      color: #ffd966;
+      text-shadow: 0 0 10px #ffd966, 0 0 20px #fff;
+      animation: pulse 2.5s ease-in-out infinite;
+    }
+
+    @keyframes glow {
+      0%, 100% {
+        text-shadow: 0 0 10px #ffd966, 0 0 20px #ffd966;
+      }
+      50% {
+        text-shadow: 0 0 20px #ffffff, 0 0 40px #ffd966;
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.8;
+        transform: scale(1.05);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>KAY DEK NA AAYA HAI</h1>
+  <p>Made by <span class="signature">Shahezad Khan</span></p>
+</body>
+</html>
